@@ -69,7 +69,7 @@
 		/* qcom,esd-err-irq-gpio = <&tlmm 52 0x2004>; */
 
 		qcom,bl-update-flag = "delay_until_first_frame";
-		qcom,mdss-dsi-panel-dc-threshold = <610>;
+		qcom,mdss-dsi-panel-dc-threshold = <0>;
 		qcom,mdss-dsi-display-timings {
 			timing@0{
 				qcom,mdss-dsi-panel-width = <1080>;

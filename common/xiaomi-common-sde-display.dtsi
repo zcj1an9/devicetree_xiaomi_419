@@ -253,6 +253,7 @@
 
 
 &dsi_visionox_fhd_r66455_cmd {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0E>;
 	qcom,mdss-dsi-t-clk-pre = <0x36>;
 
@@ -276,6 +277,7 @@
 };
 
 &dsi_visionox_fhd_r66455_vid {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0E>;
 	qcom,mdss-dsi-t-clk-pre = <0x36>;
 
@@ -290,6 +292,7 @@
 };
 
 &dsi_gvo_fhd_rm69299_cmd {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0e>;
 	qcom,mdss-dsi-t-clk-pre = <0x34>;
 	qcom,mdss-dsi-display-timings {
@@ -303,6 +306,7 @@
 };
 
 &dsi_tianma_fhd_rm69299_cmd {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0e>;
 	qcom,mdss-dsi-t-clk-pre = <0x34>;
 	qcom,mdss-dsi-display-timings {
@@ -316,6 +320,7 @@
 };
 
 &dsi_jdi_fhd_nt35596s_video {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0E>;
 	qcom,mdss-dsi-t-clk-pre = <0x34>;
 	qcom,mdss-dsi-display-timings {
@@ -328,6 +333,7 @@
 };
 
 &dsi_tianma_fhd_nt36672a_video {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0E>;
 	qcom,mdss-dsi-t-clk-pre = <0x33>;
 	qcom,mdss-dsi-display-timings {
@@ -340,6 +346,7 @@
 };
 
 &dsi_ebbg_fhd_ft8716_video {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0D>;
 	qcom,mdss-dsi-t-clk-pre = <0x2F>;
 	qcom,mdss-dsi-display-timings {
@@ -352,6 +359,7 @@
 };
 
 &dsi_ebbg_fhd_ft8719_video {
+	qcom,mdss-dsi-panel-dc-threshold = <0>;
 	qcom,mdss-dsi-t-clk-post = <0x0E>;
 	qcom,mdss-dsi-t-clk-pre = <0x41>;
 
